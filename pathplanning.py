@@ -32,7 +32,7 @@ class Pathplanning:
             self.map.append(inner_grid)
 
         # Start and Goal Positions
-        self.map[0][0] = 'S'
+        self.map[self.robot_height][self.robot_width] = 'S'
         self.map[self.height - 1][self.width - 1] = 'G'
 
         if not self.is_solvable(self.robot_start, self.robot_end):
