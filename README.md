@@ -17,6 +17,7 @@ Faster or slower traversal time:
 0.4 is the value at which the probability of "walls" generated
 6. Line 28: if r < 0.4.
 
+
 The A* file is added for further development of algorithms. In this file you can customize your values as well. In addition, I added a feature where you can customize your own map and run it to see your digital robot traverse through your own made course.
 
 Note: '#' are walls and '.' are traversible spaces that the robot can move to.
